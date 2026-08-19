@@ -1,0 +1,1 @@
+"""Tests package for encrypted-p2p-chat."""
