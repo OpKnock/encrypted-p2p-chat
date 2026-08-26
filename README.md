@@ -41,8 +41,7 @@ This project includes step-by-step learning materials covering security theory, 
 | [04 - Challenges](learn/04-CHALLENGES.md) | Extension ideas and exercises |
 
 
-## Author\n\nMehul Wagde (wagdemehul@gmail.com)\n\n## License
 
-AGPL 3.0
+
 
 
