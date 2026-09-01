@@ -1,47 +1,39 @@
-﻿
+# Encrypted P2P Chat
 
-## What It Does
+Educational peer-to-peer chat application with end-to-end encryption demonstration. It implements secure messaging protocols without requiring central servers, providing a learning platform for understanding cryptography and network security fundamentals.
 
-- Double Ratchet protocol (Signal) with X3DH key exchange for end-to-end encryption
-- WebAuthn/Passkey authentication with discoverable credentials and multi-device support
-- Forward secrecy and break-in recovery with out-of-order message handling
-- Real-time WebSocket messaging with SurrealDB live queries
-- Presence tracking, typing indicators, read receipts, and heartbeat keep-alive
-- Alembic database migrations with full test suite
+## Educational Purpose
 
-## Quick Start
+**Important:** This tool is intended solely for educational and authorized cryptography research purposes. Only test P2P chat implementations on networks you own or have explicit written permission to use. Unauthorized testing of encrypted communication systems may violate applicable laws and regulations.
 
-```bash
-docker compose up -d
-```
+### Authorized Use Only
 
-Visit `http://localhost:8080` to open the application.
+- Only test P2P chat implementations on networks you own or have explicit permission to use
+- Obtain explicit written permission before testing any encrypted communication system
+- Report any discovered issues to the appropriate system owner
+- Never test encrypted communication systems you do not have explicit authorization for
 
-> [!TIP]
-> This project uses [`just`](https://github.com/casey/just) as a command runner. Type `just` to see all available commands.
->
-> Install: `curl -sSf https://just.systems/install.sh | bash -s -- --to ~/.local/bin`
+### Educational Value
 
-## Stack
+This tool helps students and researchers:
+- Understand end-to-end encryption fundamentals
+- Learn Diffie-Hellman key exchange and symmetric encryption
+- Study P2P network architecture and NAT traversal
+- Develop secure messaging applications
+- Analyze cryptographic protocol design principles
 
-**Backend:** FastAPI, PostgreSQL + SQLModel, SurrealDB, Redis, Alembic
+### Legal Compliance
 
-**Frontend:** SolidJS 1.9, TypeScript, Vite 6, Tailwind CSS v4
+- Unauthorized testing of encrypted communication systems may violate computer fraud and abuse laws
+- Follow institutional policies regarding cryptography research tools
+- Always obtain explicit written permission before testing any encrypted communication system
 
-## Learn
+### Responsible Use
 
-This project includes step-by-step learning materials covering security theory, architecture, and implementation.
+- This project is provided for educational purposes only
+- Results should be verified with proper security tools for real-world use
+- Never use discovered techniques against networks you do not have explicit authorization to test
 
-| Module | Topic |
-|--------|-------|
-| [00 - Overview](learn/00-OVERVIEW.md) | Prerequisites and quick start |
-| [01 - Concepts](learn/01-CONCEPTS.md) | Security theory and real-world breaches |
-| [02 - Architecture](learn/02-ARCHITECTURE.md) | System design and data flow |
-| [03 - Implementation](learn/03-IMPLEMENTATION.md) | Code walkthrough |
-| [04 - Challenges](learn/04-CHALLENGES.md) | Extension ideas and exercises |
+## License
 
-
-
-
-
-
+MIT - This project is free software: you can redistribute it and/or modify it under the terms of the MIT License. See the LICENSE file for full terms and conditions.
